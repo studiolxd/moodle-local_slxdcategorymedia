@@ -1,0 +1,59 @@
+{{!
+    This file is part of Moodle - https://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
+}}
+{{!
+    @template local_slxdcategorymedia/manage
+
+    Page with the icon and the header photo of a course category: an introduction, the current images and the form
+    with one file manager for each of them.
+
+    Context variables required for this template:
+    * heading - Page section heading.
+    * categoryname - Name of the category (formatted).
+    * categoryurl - URL of the category in the course catalogue.
+    * iconurl - URL of the current icon, empty if there is none.
+    * bannerurl - URL of the current header photo, empty if there is none.
+    * form - HTML of the form.
+
+    Example context (json):
+    {
+        "heading": "Category images",
+        "categoryname": "Languages",
+        "categoryurl": "https://example.com/course/index.php?categoryid=3",
+        "iconurl": "https://example.com/pluginfile.php/20/local_slxdcategorymedia/icon/1759536000/speech.svg",
+        "bannerurl": "",
+        "form": "<form></form>"
+    }
+}}
+<div class="local-slxdcategorymedia">
+    <h2>{{heading}}</h2>
+    <p>{{#str}}intro, local_slxdcategorymedia, {{categoryname}}{{/str}}</p>
+    <p><a href="{{categoryurl}}">{{#str}}viewcategory, local_slxdcategorymedia, {{categoryname}}{{/str}}</a></p>
+    <h3 class="h5">{{#str}}currentimages, local_slxdcategorymedia{{/str}}</h3>
+    <dl class="row mb-4">
+        <dt class="col-sm-3">{{#str}}icon, local_slxdcategorymedia{{/str}}</dt>
+        <dd class="col-sm-9">
+            {{#iconurl}}<img src="{{iconurl}}" alt="{{#str}}iconalt, local_slxdcategorymedia, {{categoryname}}{{/str}}" width="48" height="48" class="border p-1">{{/iconurl}}
+            {{^iconurl}}{{#str}}noimage, local_slxdcategorymedia{{/str}}{{/iconurl}}
+        </dd>
+        <dt class="col-sm-3">{{#str}}banner, local_slxdcategorymedia{{/str}}</dt>
+        <dd class="col-sm-9">
+            {{#bannerurl}}<img src="{{bannerurl}}" alt="{{#str}}banneralt, local_slxdcategorymedia, {{categoryname}}{{/str}}" class="img-fluid border" style="max-height: 160px;">{{/bannerurl}}
+            {{^bannerurl}}{{#str}}noimage, local_slxdcategorymedia{{/str}}{{/bannerurl}}
+        </dd>
+    </dl>
+    {{{form}}}
+</div>
