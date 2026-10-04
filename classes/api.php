@@ -173,6 +173,7 @@ class api {
      */
     public static function get_filemanager_options(string $filearea): array {
         global $CFG;
+        require_once($CFG->dirroot . '/repository/lib.php'); // FILE_INTERNAL.
         self::validate_filearea($filearea);
         return [
             'subdirs' => 0,

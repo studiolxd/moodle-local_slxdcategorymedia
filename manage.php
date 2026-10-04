@@ -23,6 +23,7 @@
  */
 
 require_once(__DIR__ . '/../../config.php');
+require_once($CFG->libdir . '/filelib.php');
 
 use local_slxdcategorymedia\api;
 use local_slxdcategorymedia\form\media_form;
