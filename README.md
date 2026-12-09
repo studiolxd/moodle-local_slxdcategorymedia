@@ -15,7 +15,7 @@ genérico (sin textos ni datos de ninguna organización).
 
 - Moodle 4.5 a 5.3 (`requires = 2024100700`, `supported = [405, 503]`) y PHP 8.1 o superior (el mínimo que exija la versión de Moodle).
 - Sin dependencias de otros plugins.
-- Versión 0.1.0, madurez ALPHA.
+- Versión 0.2.0, madurez ALPHA.
 
 ## Instalación
 
