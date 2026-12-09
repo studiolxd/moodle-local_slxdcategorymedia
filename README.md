@@ -7,19 +7,19 @@ categoría:
 - **Foto de cabecera**: JPEG, PNG o WebP, para mostrarla como banda ancha detrás del título de la página de la
   categoría.
 
-Moodle 5.3 no tiene campos personalizados de categoría; este plugin cubre ese hueco para las imágenes. No muestra nada
+Moodle (hasta la 5.3) no tiene campos personalizados de categoría; este plugin cubre ese hueco para las imágenes. No muestra nada
 por sí mismo: **el tema** (u otro plugin) decide dónde usarlas a través de su API. Desarrollado por Studio LXD; es
 genérico (sin textos ni datos de ninguna organización).
 
 ## Requisitos
 
-- Moodle 5.3 o superior (`requires = 2026100200`, `supported = [503, 503]`) y PHP 8.3 o superior.
+- Moodle 4.5 a 5.3 (`requires = 2024100700`, `supported = [405, 503]`) y PHP 8.1 o superior (el mínimo que exija la versión de Moodle).
 - Sin dependencias de otros plugins.
 - Versión 0.1.0, madurez ALPHA.
 
 ## Instalación
 
-1. Copiar la carpeta en `public/local/slxdcategorymedia`.
+1. Copiar la carpeta en `local/slxdcategorymedia` (en Moodle 5.1 o superior, `public/local/slxdcategorymedia`).
 2. Ejecutar la actualización: *Administración del sitio > Notificaciones*, o `php admin/cli/upgrade.php`.
 
 ## Uso
@@ -80,7 +80,7 @@ del núcleo.
   menú y permisos) y `tests/privacy/provider_test.php`.
 - Behat: `tests/behat/manage_images.feature` (subir y quitar imágenes de una categoría; sin acceso para quien crea
   cursos).
-- CI: `.github/workflows/ci.yml` (moodle-plugin-ci 4; `main` × PHP 8.3/8.4 × MariaDB/PostgreSQL 17).
+- CI: `.github/workflows/ci.yml` (moodle-plugin-ci 4; Moodle 4.5, 5.1, 5.2 y 5.3 (PHP 8.1 a 8.4, PostgreSQL 17 y MariaDB 11.4)).
 
 ## Licencia
 
