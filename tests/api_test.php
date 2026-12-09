@@ -18,6 +18,7 @@ namespace local_slxdcategorymedia;
 
 use PHPUnit\Framework\Attributes\CoversClass;
 
+#[CoversClass(api::class)]
 /**
  * Tests for the public API of local_slxdcategorymedia.
  *
@@ -26,7 +27,6 @@ use PHPUnit\Framework\Attributes\CoversClass;
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_slxdcategorymedia\api
  */
-#[CoversClass(api::class)]
 final class api_test extends \advanced_testcase {
     /** @var string Test icon. */
     private const ICON = __DIR__ . '/fixtures/icon.svg';

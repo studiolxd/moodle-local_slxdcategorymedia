@@ -19,6 +19,7 @@ namespace local_slxdcategorymedia\privacy;
 use core_privacy\local\metadata\null_provider;
 use PHPUnit\Framework\Attributes\CoversClass;
 
+#[CoversClass(provider::class)]
 /**
  * Tests for the privacy provider of local_slxdcategorymedia.
  *
@@ -27,7 +28,6 @@ use PHPUnit\Framework\Attributes\CoversClass;
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \local_slxdcategorymedia\privacy\provider
  */
-#[CoversClass(provider::class)]
 final class provider_test extends \core_privacy\tests\provider_testcase {
     /**
      * The plugin declares that it stores no personal data, with an existing explanation string.

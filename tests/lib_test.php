@@ -23,6 +23,7 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/local/slxdcategorymedia/lib.php');
 
+#[CoversFunction('local_slxdcategorymedia_extend_navigation_category_settings')]
 /**
  * Tests for the callbacks and the capability of local_slxdcategorymedia.
  *
@@ -31,7 +32,6 @@ require_once($CFG->dirroot . '/local/slxdcategorymedia/lib.php');
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     ::local_slxdcategorymedia_extend_navigation_category_settings
  */
-#[CoversFunction('local_slxdcategorymedia_extend_navigation_category_settings')]
 final class lib_test extends \advanced_testcase {
     /**
      * Runs the navigation callback on an empty category administration node.
